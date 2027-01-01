@@ -32,9 +32,9 @@ keywords = [
     "PhotoImage",
     "threading",
     "multithreading",
-    "free-threading",
     "image-format",
     "file-format",
+    "free-threading",
 ]
 classifiers = [
     "Operating System :: OS Independent",

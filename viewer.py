@@ -26,7 +26,7 @@ __author__ = 'Ilya Razmanov'
 __copyright__ = '(c) 2025-2026 Ilya Razmanov'
 __credits__ = 'Ilya Razmanov'
 __license__ = 'unlicense'
-__version__ = '2.34.24.34'  # 24 Oct 2026
+__version__ = '3.37.1.34'  # 1 Jan 2027
 __maintainer__ = 'Ilya Razmanov'
 __email__ = 'ilyarazmanov@gmail.com'
 __status__ = 'Production'
@@ -93,8 +93,8 @@ def ShowInfo(event=None):
     file_size_str = '{:.2f} Mb'.format(file_size / 1048576) if (file_size > 1048576) else '{:.2f} Kb'.format(file_size / 1024) if (file_size > 1024) else '{} bytes'.format(file_size)
     creation_str = str(ctime(Path(sourcefilename).stat().st_ctime)) if int(python_version_tuple()[1]) < 12 else str(ctime(Path(sourcefilename).stat().st_birthtime))
     modification_str = str(ctime(Path(sourcefilename).stat().st_mtime))
-    message = 'PNMViewer ver. {0}\nPython: {1}\nModules:\n{2} ver. {3}\n{4} ver. {5}\n{6} ver. {7}'.format(
-        __version__, python_version(), pypnm.__name__, pypnm.__version__, pnglpng.__name__, pnglpng.__version__, pnglpng.png.__name__, pnglpng.png.__version__
+    message = 'PNMViewer ver. {0}\nPython: {1}\nModules:\n{2} ver. {3} {8}\n{4} ver. {5}\n{6} ver. {7}'.format(
+        __version__, python_version(), pypnm.__name__, pypnm.__version__, pnglpng.__name__, pnglpng.__version__, pnglpng.png.__name__, pnglpng.png.__version__, pypnm.SUBVERSION
     )
     detail = 'File: {file_name}\nSize: {file_size}\nCreated: {created}\nModified: {modified}\n\nImage properties:\nWidth: {width} px\nHeight: = {height} px\nChannels: {channels} channel{s}\nColors: {colors} per channel'.format(
         file_name=sourcefilename, file_size=file_size_str, created=creation_str, modified=modification_str, width=X, height=Y, channels=Z, colors=maxcolors + 1, s='s' if Z > 1 else ''

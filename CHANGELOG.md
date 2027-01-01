@@ -17,6 +17,7 @@ Current versioning for this branch is MAINVERSION.MMsinceJan2024.DD.34.
 
 | Version | Date | Major changes |
 | :---- | :---- | :---- |
+| 3.37.1.34 | 1 Jan 2027 | More systematic free-threading environment detection and reporting to host. |
 | 3.34.24.34 | 24 Oct 2026 | Multithreading added to `list2bin` function. Speed became proportional to CPU cores number when run under free-threaded Python. |
 
 ### Version 2
