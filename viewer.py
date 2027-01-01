@@ -15,10 +15,10 @@ not supported by Tkinter, since it recodes them to binary on the fly.
 """
 
 __author__ = 'Ilya Razmanov'
-__copyright__ = '(c) 2025-2026 Ilya Razmanov'
+__copyright__ = '(c) 2025-2027 Ilya Razmanov'
 __credits__ = 'Ilya Razmanov'
 __license__ = 'unlicense'
-__version__ = '3.34.24.1'  # 24 Oct 2026
+__version__ = '3.37.1.314'  # 1 Jan 2027
 __maintainer__ = 'Ilya Razmanov'
 __email__ = 'ilyarazmanov@gmail.com'
 __status__ = 'Production'
@@ -73,7 +73,7 @@ def ShowInfo(event=None) -> None:
     modification_str = strftime('%d %B %Y %H:%M:%S', localtime(Path(sourcefilename).stat().st_mtime))
     showinfo(
         title='General information',
-        message=f'PNMViewer ver. {__version__}\nPython: {python_version()}\nModules:\n{pypnm.__name__} ver. {pypnm.__version__}',
+        message=f'PNMViewer ver. {__version__}\nPython: {python_version()}\nModules:\n{pypnm.__name__} ver. {pypnm.__version__} {pypnm.SUBVERSION}',
         detail=f'File properties:\n{sourcefilename}\nSize: {file_size_str}\nCreated:  {creation_str}\nModified: {modification_str}\n\nImage properties:\nWidth: {X} px\nHeight: {Y} px\nChannels: {Z} channel{"s" if Z > 1 else ""}\nColor depth: {maxcolors + 1} gradations/channel',
     )
 
